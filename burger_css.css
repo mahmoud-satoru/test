@@ -1,0 +1,59 @@
+*{border: 0px ; margin: 0px;}
+html{ scroll-behavior: smooth;}
+.nav{display: flex;
+        justify-content: space-between;
+    background: #3e3e3e;}
+.nave img{width: 130px; 
+    margin-left: 100px;
+margin-top: 5px;
+margin-bottom: 5px;}
+.links a{margin-left: 30px; font-size: larger; text-decoration: none; font-size: 20px; color: rgb(255, 255, 255);}    
+.nav_b{margin-right: 100px;
+margin-top: 50px;}
+
+.font_1{font-family: Barlow Condensed; font-weight: 500;}
+.font_2{font-family: Barlow Condensed; font-weight: 500; }
+
+
+.logo{text-align: center; margin-top: 70px; height: 260px;}
+.head{text-align: center; color: aliceblue; margin-top: 30px; font-size: 60px;} 
+.head2{text-align: center; color: aliceblue; margin-top: 20px; font-size: 20px;} 
+
+.size{height: 100vh;width: 100%;background-color: #3e3e3e; }
+.size_2{width: 100%; height: 70vh; display: flex;justify-content: space-between;background: #7b3f3f;}
+
+.size_3{width: 50%; height: 70vh; background: #73281A; display: flex; justify-content: center;align-items: center; }
+.size_3 img{height: 55vh; }
+.size_4{width: 50%; height: 70vh; background: #73281A; justify-items: center;
+    padding-right: 2vw;
+    padding-left: 2vw;
+}
+.add{text-align: center; font-family:Barlow Condensed ; font-size: 70px; font-weight:500 !important ; color: aliceblue; background-color: #3e3e3e; padding-bottom: 30px; padding-top: 30px;}
+.add_2{text-align: center; font-family:Barlow Condensed ; font-size: 70px; font-weight:500 !important ; color: aliceblue; background-color: #73281A; padding-bottom: 15px; padding-top: 30px;}
+
+.list_1 li{margin-right: 60px; color: aliceblue;  list-style-type: square;}
+.list_1 ul{padding-left: 0px; color: aliceblue; font-family:Barlow Condensed ;}
+.list_1{display: flex; width: 600px; justify-content: center; height: 40px; text-align: center; margin: auto;padding-top: 10px;}
+
+
+.lab{width: 517px; height: 40px; border-radius: 5px;}
+
+.where_1{display:flex; align-items: center; justify-content: center; }
+.where_2{padding-top: 60px;}
+.where_4{padding-top: 20px;}
+label{display: block;
+margin-bottom: 10px;
+ color: aliceblue;
+font-family:Barlow Condensed ;
+}
+
+.where_3{width: 517px;
+height: 162px;}
+label{display: block;
+margin-bottom: 10px;
+ color: aliceblue;
+font-family:Barlow Condensed ;
+}
+
+.butt{width: 517px; height: 50px; border: white 2px solid; border-radius: 10px; background-color: #73281A; text-align: center; margin-top: 20px; color: aliceblue;font-family:Barlow Condensed ; font-size: 30px; font-weight: 400;
+ } 
